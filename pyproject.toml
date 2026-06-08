@@ -1,0 +1,17 @@
+[project]
+name = "garrison-signature"
+version = "0.1.0"
+description = "A pre-registered built-but-parked CD8 signature for checkpoint-immunotherapy response, with direction set by tumour immunogenicity."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Raimo van der Klein" }]
+dependencies = ["scipy"]
+
+[project.optional-dependencies]
+# only needed to regenerate the JSONs from raw single-cell data
+build = ["pandas", "scipy", "scikit-learn", "statsmodels", "matplotlib"]
+
+[project.urls]
+Repository = "https://github.com/raimovanderklein/garrison-signature"
+Paper = "https://doi.org/10.5281/zenodo.20479101"

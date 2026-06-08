@@ -1,0 +1,116 @@
+[
+ {
+  "patient": "Pre_P1",
+  "response": "Responder",
+  "n_cells": 229,
+  "parked_score": 0.209351
+ },
+ {
+  "patient": "Pre_P12",
+  "response": "Non-responder",
+  "n_cells": 330,
+  "parked_score": -0.157107
+ },
+ {
+  "patient": "Pre_P15",
+  "response": "Non-responder",
+  "n_cells": 304,
+  "parked_score": -0.07092
+ },
+ {
+  "patient": "Pre_P2",
+  "response": "Non-responder",
+  "n_cells": 337,
+  "parked_score": -0.774243
+ },
+ {
+  "patient": "Pre_P20",
+  "response": "Non-responder",
+  "n_cells": 323,
+  "parked_score": -0.438186
+ },
+ {
+  "patient": "Pre_P24",
+  "response": "Responder",
+  "n_cells": 338,
+  "parked_score": 0.447582
+ },
+ {
+  "patient": "Pre_P25",
+  "response": "Non-responder",
+  "n_cells": 371,
+  "parked_score": -0.291893
+ },
+ {
+  "patient": "Pre_P26",
+  "response": "Responder",
+  "n_cells": 333,
+  "parked_score": 0.527475
+ },
+ {
+  "patient": "Pre_P27",
+  "response": "Non-responder",
+  "n_cells": 343,
+  "parked_score": -0.695348
+ },
+ {
+  "patient": "Pre_P28",
+  "response": "Responder",
+  "n_cells": 337,
+  "parked_score": 0.482227
+ },
+ {
+  "patient": "Pre_P29",
+  "response": "Responder",
+  "n_cells": 163,
+  "parked_score": -0.250574
+ },
+ {
+  "patient": "Pre_P3",
+  "response": "Non-responder",
+  "n_cells": 245,
+  "parked_score": 0.252607
+ },
+ {
+  "patient": "Pre_P31",
+  "response": "Non-responder",
+  "n_cells": 351,
+  "parked_score": -0.546186
+ },
+ {
+  "patient": "Pre_P33",
+  "response": "Responder",
+  "n_cells": 452,
+  "parked_score": 0.497718
+ },
+ {
+  "patient": "Pre_P35",
+  "response": "Responder",
+  "n_cells": 238,
+  "parked_score": 0.325174
+ },
+ {
+  "patient": "Pre_P4",
+  "response": "Non-responder",
+  "n_cells": 311,
+  "parked_score": -0.358525
+ },
+ {
+  "patient": "Pre_P6",
+  "response": "Non-responder",
+  "n_cells": 288,
+  "parked_score": -0.157717
+ },
+ {
+  "patient": "Pre_P7",
+  "response": "Responder",
+  "n_cells": 368,
+  "parked_score": 0.47417
+ },
+ {
+  "patient": "Pre_P8",
+  "response": "Responder",
+  "n_cells": 267,
+  "parked_score": 0.50939
+ }
+]

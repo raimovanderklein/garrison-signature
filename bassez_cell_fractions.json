@@ -1,0 +1,205 @@
+[
+ {
+  "patient": "BIOKEY_10",
+  "response": "E",
+  "n_cd8": 395,
+  "build_frac": 0.865823,
+  "engaged_frac": 0.131646
+ },
+ {
+  "patient": "BIOKEY_11",
+  "response": "E",
+  "n_cd8": 280,
+  "build_frac": 0.646429,
+  "engaged_frac": 0.260714
+ },
+ {
+  "patient": "BIOKEY_12",
+  "response": "E",
+  "n_cd8": 1344,
+  "build_frac": 0.907738,
+  "engaged_frac": 0.066964
+ },
+ {
+  "patient": "BIOKEY_14",
+  "response": "NE",
+  "n_cd8": 438,
+  "build_frac": 0.899543,
+  "engaged_frac": 0.018265
+ },
+ {
+  "patient": "BIOKEY_15",
+  "response": "E",
+  "n_cd8": 340,
+  "build_frac": 0.75,
+  "engaged_frac": 0.197059
+ },
+ {
+  "patient": "BIOKEY_16",
+  "response": "E",
+  "n_cd8": 1152,
+  "build_frac": 0.376736,
+  "engaged_frac": 0.616319
+ },
+ {
+  "patient": "BIOKEY_17",
+  "response": "NE",
+  "n_cd8": 48,
+  "build_frac": 0.958333,
+  "engaged_frac": 0.020833
+ },
+ {
+  "patient": "BIOKEY_18",
+  "response": "E",
+  "n_cd8": 92,
+  "build_frac": 0.934783,
+  "engaged_frac": 0.054348
+ },
+ {
+  "patient": "BIOKEY_19",
+  "response": "NE",
+  "n_cd8": 553,
+  "build_frac": 0.831826,
+  "engaged_frac": 0.01085
+ },
+ {
+  "patient": "BIOKEY_2",
+  "response": "NE",
+  "n_cd8": 306,
+  "build_frac": 0.921569,
+  "engaged_frac": 0.009804
+ },
+ {
+  "patient": "BIOKEY_20",
+  "response": "NE",
+  "n_cd8": 46,
+  "build_frac": 0.826087,
+  "engaged_frac": 0.108696
+ },
+ {
+  "patient": "BIOKEY_21",
+  "response": "NE",
+  "n_cd8": 52,
+  "build_frac": 0.692308,
+  "engaged_frac": 0.019231
+ },
+ {
+  "patient": "BIOKEY_22",
+  "response": "NE",
+  "n_cd8": 26,
+  "build_frac": 0.923077,
+  "engaged_frac": 0.076923
+ },
+ {
+  "patient": "BIOKEY_23",
+  "response": "NE",
+  "n_cd8": 23,
+  "build_frac": 0.782609,
+  "engaged_frac": 0.043478
+ },
+ {
+  "patient": "BIOKEY_24",
+  "response": "NE",
+  "n_cd8": 181,
+  "build_frac": 0.939227,
+  "engaged_frac": 0.022099
+ },
+ {
+  "patient": "BIOKEY_25",
+  "response": "NE",
+  "n_cd8": 48,
+  "build_frac": 0.854167,
+  "engaged_frac": 0.104167
+ },
+ {
+  "patient": "BIOKEY_26",
+  "response": "NE",
+  "n_cd8": 44,
+  "build_frac": 0.75,
+  "engaged_frac": 0.068182
+ },
+ {
+  "patient": "BIOKEY_27",
+  "response": "NE",
+  "n_cd8": 270,
+  "build_frac": 0.807407,
+  "engaged_frac": 0.011111
+ },
+ {
+  "patient": "BIOKEY_28",
+  "response": "E",
+  "n_cd8": 334,
+  "build_frac": 0.341317,
+  "engaged_frac": 0.628743
+ },
+ {
+  "patient": "BIOKEY_29",
+  "response": "NE",
+  "n_cd8": 90,
+  "build_frac": 0.911111,
+  "engaged_frac": 0.055556
+ },
+ {
+  "patient": "BIOKEY_3",
+  "response": "NE",
+  "n_cd8": 92,
+  "build_frac": 0.880435,
+  "engaged_frac": 0.076087
+ },
+ {
+  "patient": "BIOKEY_30",
+  "response": "NE",
+  "n_cd8": 27,
+  "build_frac": 0.851852,
+  "engaged_frac": 0.037037
+ },
+ {
+  "patient": "BIOKEY_31",
+  "response": "E",
+  "n_cd8": 118,
+  "build_frac": 0.610169,
+  "engaged_frac": 0.372881
+ },
+ {
+  "patient": "BIOKEY_4",
+  "response": "NE",
+  "n_cd8": 928,
+  "build_frac": 0.778017,
+  "engaged_frac": 0.112069
+ },
+ {
+  "patient": "BIOKEY_5",
+  "response": "E",
+  "n_cd8": 718,
+  "build_frac": 0.654596,
+  "engaged_frac": 0.264624
+ },
+ {
+  "patient": "BIOKEY_6",
+  "response": "NE",
+  "n_cd8": 269,
+  "build_frac": 0.847584,
+  "engaged_frac": 0.01487
+ },
+ {
+  "patient": "BIOKEY_7",
+  "response": "NE",
+  "n_cd8": 27,
+  "build_frac": 0.814815,
+  "engaged_frac": 0.0
+ },
+ {
+  "patient": "BIOKEY_8",
+  "response": "NE",
+  "n_cd8": 85,
+  "build_frac": 0.635294,
+  "engaged_frac": 0.094118
+ },
+ {
+  "patient": "BIOKEY_9",
+  "response": "NE",
+  "n_cd8": 108,
+  "build_frac": 0.916667,
+  "engaged_frac": 0.0
+ }
+]

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# raw single-cell data is NOT shipped (large / controlled-access).
+# The derived per-sample cell-fraction JSONs (root) are what ship.
+# To regenerate them, fetch the accessions in data/README.md and run build_fractions.py.
+data/*
+!data/README.md
